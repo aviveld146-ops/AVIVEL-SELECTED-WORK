@@ -1,0 +1,1178 @@
+{
+  "categories": [
+    {
+      "id": "copy",
+      "title": "עבודות קופי",
+      "intro": "מילים, רעיונות וכל מה שביניהם.",
+      "projects": [
+        {
+          "id": "apropo",
+          "title": "אפרופו",
+          "description": "",
+          "items": [
+            {
+              "type": "image",
+              "src": "assets/c6790b53a37a5a00.webp",
+              "width": 1122,
+              "height": 1402
+            },
+            {
+              "type": "image",
+              "src": "assets/a83e29abea27c852.webp",
+              "width": 1122,
+              "height": 1402
+            },
+            {
+              "type": "image",
+              "src": "assets/4a5543a29421761e.webp",
+              "width": 1031,
+              "height": 1280
+            },
+            {
+              "type": "image",
+              "src": "assets/08e36e9e509b0089.webp",
+              "width": 1031,
+              "height": 1280
+            },
+            {
+              "type": "image",
+              "src": "assets/9b53212e4a335ad7.webp",
+              "width": 1280,
+              "height": 771
+            }
+          ]
+        },
+        {
+          "id": "tinder",
+          "title": "טינדר",
+          "description": "",
+          "items": [
+            {
+              "type": "image",
+              "src": "assets/c5365a7fc78f3881.webp",
+              "width": 1360,
+              "height": 768
+            },
+            {
+              "type": "image",
+              "src": "assets/5205c8b702452c2d.webp",
+              "width": 1376,
+              "height": 752
+            },
+            {
+              "type": "image",
+              "src": "assets/5ea99acb9e77ecff.webp",
+              "width": 1698,
+              "height": 926
+            }
+          ]
+        },
+        {
+          "id": "marvel-one-in-nine",
+          "title": "אחת מתשע",
+          "description": "",
+          "items": [
+            {
+              "type": "image",
+              "src": "assets/f0d4a0bf020762be.webp",
+              "width": 1254,
+              "height": 1254
+            },
+            {
+              "type": "image",
+              "src": "assets/62b47bd94bacf71d.webp",
+              "width": 1062,
+              "height": 2200
+            },
+            {
+              "type": "image",
+              "src": "assets/093e8d1a50007253.webp",
+              "width": 780,
+              "height": 1740
+            },
+            {
+              "type": "image",
+              "src": "assets/1673b2af156b4442.webp",
+              "width": 378,
+              "height": 1280
+            },
+            {
+              "type": "image",
+              "src": "assets/45fabb61b3568a61.webp",
+              "width": 780,
+              "height": 1740
+            }
+          ]
+        },
+        {
+          "id": "vote-2026",
+          "title": "בחירות 2026",
+          "description": "",
+          "items": [
+            {
+              "type": "image",
+              "src": "assets/4658b283e9cc5e72.webp",
+              "width": 1086,
+              "height": 1448
+            },
+            {
+              "type": "image",
+              "src": "assets/2feea99b11d1a4c2.webp",
+              "width": 1086,
+              "height": 1448
+            },
+            {
+              "type": "image",
+              "src": "assets/9b729966de239c96.webp",
+              "width": 1086,
+              "height": 1448
+            }
+          ]
+        },
+        {
+          "id": "timberland",
+          "title": "טימברלנד",
+          "description": "",
+          "items": [
+            {
+              "type": "image",
+              "src": "assets/8c69a477d10260d5.webp",
+              "width": 1254,
+              "height": 1254
+            },
+            {
+              "type": "image",
+              "src": "assets/7dec379cbbc6661b.webp",
+              "width": 1283,
+              "height": 1226
+            },
+            {
+              "type": "image",
+              "src": "assets/684a996821098358.webp",
+              "width": 1254,
+              "height": 1254
+            },
+            {
+              "type": "image",
+              "src": "assets/c322c795efc79f11.webp",
+              "width": 1040,
+              "height": 992
+            }
+          ]
+        },
+        {
+          "id": "backpacks",
+          "title": "תיקי מוצ׳ילה",
+          "description": "",
+          "items": [
+            {
+              "type": "image",
+              "src": "assets/86d9773b40f98758.webp",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "type": "video",
+              "src": "assets/3749f2e4a3b5180b.mp4",
+              "poster": "assets/3749f2e4a3b5180b.jpg"
+            },
+            {
+              "type": "image",
+              "src": "assets/17d32824a021d080.webp",
+              "width": 1672,
+              "height": 941
+            },
+            {
+              "type": "image",
+              "src": "assets/391c646eec7c0685.webp",
+              "width": 1672,
+              "height": 941
+            }
+          ]
+        },
+        {
+          "id": "mcdonalds",
+          "title": "מקדונאלדס",
+          "description": "",
+          "items": [
+            {
+              "type": "image",
+              "src": "assets/b2725559bb80d224.webp",
+              "width": 1672,
+              "height": 941
+            },
+            {
+              "type": "image",
+              "src": "assets/cc074d16647f645b.webp",
+              "width": 1672,
+              "height": 941
+            },
+            {
+              "type": "image",
+              "src": "assets/7c252f78b4727e28.webp",
+              "width": 1672,
+              "height": 941
+            },
+            {
+              "type": "image",
+              "src": "assets/3c02bf5e90e64242.webp",
+              "width": 1672,
+              "height": 941
+            },
+            {
+              "type": "image",
+              "src": "assets/cd400af925f3e581.webp",
+              "width": 1672,
+              "height": 941
+            },
+            {
+              "type": "image",
+              "src": "assets/ee44b4880c0dd02c.webp",
+              "width": 1672,
+              "height": 941
+            },
+            {
+              "type": "image",
+              "src": "assets/c31c5847506cde35.webp",
+              "width": 1672,
+              "height": 941
+            },
+            {
+              "type": "image",
+              "src": "assets/636ead84711098d4.webp",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "type": "image",
+              "src": "assets/34b3d9d3c7128a92.webp",
+              "width": 1536,
+              "height": 1024
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "title": "עיצוב",
+      "intro": "רעיונות שקיבלו צורה.",
+      "projects": [
+        {
+          "id": "golda-kawiaii-chaos",
+          "title": "KAWIAII CHAOS",
+          "description": "",
+          "items": [
+            {
+              "type": "image",
+              "src": "assets/79ad6ddd8bbed3c5.webp",
+              "width": 1122,
+              "height": 1402
+            },
+            {
+              "type": "image",
+              "src": "assets/e9d10d1ddf2e3ca9.webp",
+              "width": 1122,
+              "height": 1402
+            },
+            {
+              "type": "image",
+              "src": "assets/1d88eabbaa3c749d.webp",
+              "width": 941,
+              "height": 1672
+            },
+            {
+              "type": "image",
+              "src": "assets/d12ea7971e5b4d44.webp",
+              "width": 941,
+              "height": 1672
+            },
+            {
+              "type": "image",
+              "src": "assets/d88f5ea320a84248.webp",
+              "width": 1254,
+              "height": 1254
+            },
+            {
+              "type": "image",
+              "src": "assets/b83b38273fb8e64d.webp",
+              "width": 1800,
+              "height": 600
+            },
+            {
+              "type": "image",
+              "src": "assets/74dcc46210d30e64.webp",
+              "width": 1708,
+              "height": 921
+            },
+            {
+              "type": "image",
+              "src": "assets/a6081bb7404e08da.webp",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "type": "image",
+              "src": "assets/4a73eb4ee731e4ba.webp",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "type": "image",
+              "src": "assets/8edf6c65900f938e.webp",
+              "width": 1800,
+              "height": 600
+            },
+            {
+              "type": "image",
+              "src": "assets/d76285da9ec7ab40.webp",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "type": "image",
+              "src": "assets/72c3060dee082865.webp",
+              "width": 1122,
+              "height": 1402
+            },
+            {
+              "type": "image",
+              "src": "assets/cbc4b17c4199db2f.webp",
+              "width": 1122,
+              "height": 1402
+            },
+            {
+              "type": "video",
+              "src": "assets/2f9ca117e990866a.mp4",
+              "poster": "assets/2f9ca117e990866a.jpg"
+            }
+          ]
+        },
+        {
+          "id": "oreo-swatch",
+          "title": "OREO X SWATCH",
+          "description": "",
+          "items": [
+            {
+              "type": "image",
+              "src": "assets/d88a01fb45f50572.webp",
+              "width": 1254,
+              "height": 1254
+            },
+            {
+              "type": "image",
+              "src": "assets/5c261da7516f76f5.webp",
+              "width": 1184,
+              "height": 1328
+            },
+            {
+              "type": "image",
+              "src": "assets/07eae8bd76465847.webp",
+              "width": 1184,
+              "height": 1328
+            },
+            {
+              "type": "image",
+              "src": "assets/222911586a1a44a9.webp",
+              "width": 1184,
+              "height": 1328
+            },
+            {
+              "type": "image",
+              "src": "assets/ee2527423a825017.webp",
+              "width": 1184,
+              "height": 1328
+            }
+          ]
+        },
+        {
+          "id": "oreo",
+          "title": "אוריאו",
+          "description": "",
+          "items": [
+            {
+              "type": "image",
+              "src": "assets/513e458de7c3f4ed.webp",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "type": "image",
+              "src": "assets/308881005d9d2329.webp",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "type": "image",
+              "src": "assets/73574ea97394f888.webp",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "type": "image",
+              "src": "assets/a95feb7ba36d7a3d.webp",
+              "width": 1312,
+              "height": 1199
+            },
+            {
+              "type": "image",
+              "src": "assets/66b76d01d4ca6d41.webp",
+              "width": 1448,
+              "height": 1086
+            },
+            {
+              "type": "image",
+              "src": "assets/bae30b30cf78c25a.webp",
+              "width": 1024,
+              "height": 1536
+            }
+          ]
+        },
+        {
+          "id": "nike",
+          "title": "נייק",
+          "description": "",
+          "items": [
+            {
+              "type": "image",
+              "src": "assets/b113edd41922e85b.webp",
+              "width": 1280,
+              "height": 698
+            },
+            {
+              "type": "image",
+              "src": "assets/f13cb868c9275dcc.webp",
+              "width": 1280,
+              "height": 669
+            },
+            {
+              "type": "image",
+              "src": "assets/232fc8ae5c71568f.webp",
+              "width": 1280,
+              "height": 669
+            }
+          ]
+        },
+        {
+          "id": "misc",
+          "title": "שונות",
+          "description": "",
+          "items": [
+            {
+              "type": "image",
+              "src": "assets/9106f3bcfae52a7f.webp",
+              "width": 1280,
+              "height": 715
+            },
+            {
+              "type": "image",
+              "src": "assets/1bb3a9edde929379.webp",
+              "width": 1280,
+              "height": 771
+            },
+            {
+              "type": "image",
+              "src": "assets/07161826e1d4cb60.webp",
+              "width": 1280,
+              "height": 715
+            },
+            {
+              "type": "image",
+              "src": "assets/b71c27e18a80b95d.webp",
+              "width": 1280,
+              "height": 969
+            },
+            {
+              "type": "image",
+              "src": "assets/b024a1b53ad48043.webp",
+              "width": 1280,
+              "height": 715
+            },
+            {
+              "type": "image",
+              "src": "assets/bfbe0358822e0dbb.webp",
+              "width": 1280,
+              "height": 956
+            },
+            {
+              "type": "image",
+              "src": "assets/60da30bee59e0b4a.webp",
+              "width": 1280,
+              "height": 698
+            },
+            {
+              "type": "image",
+              "src": "assets/784a2f2a68278c47.webp",
+              "width": 946,
+              "height": 1280
+            },
+            {
+              "type": "image",
+              "src": "assets/2e23b60e3ceae72d.webp",
+              "width": 1280,
+              "height": 859
+            },
+            {
+              "type": "image",
+              "src": "assets/ed88f3b77f9b3b59.webp",
+              "width": 1280,
+              "height": 969
+            },
+            {
+              "type": "image",
+              "src": "assets/4d37b3c7bdc6a859.webp",
+              "width": 1280,
+              "height": 1280
+            },
+            {
+              "type": "image",
+              "src": "assets/7108191cdb7bd8fb.webp",
+              "width": 1280,
+              "height": 859
+            },
+            {
+              "type": "image",
+              "src": "assets/cbfa93858a9f1c04.webp",
+              "width": 1280,
+              "height": 859
+            },
+            {
+              "type": "image",
+              "src": "assets/732e5bcacbeac4c3.webp",
+              "width": 1280,
+              "height": 1280
+            },
+            {
+              "type": "image",
+              "src": "assets/fbe246347740933f.webp",
+              "width": 1280,
+              "height": 715
+            },
+            {
+              "type": "image",
+              "src": "assets/25fc4279b53d7a24.webp",
+              "width": 1280,
+              "height": 698
+            },
+            {
+              "type": "image",
+              "src": "assets/8f7b8a71a1b43c5f.webp",
+              "width": 1280,
+              "height": 1280
+            },
+            {
+              "type": "image",
+              "src": "assets/e7e38f1db53fbcb7.webp",
+              "width": 806,
+              "height": 1280
+            },
+            {
+              "type": "image",
+              "src": "assets/79cf32ea436754ba.webp",
+              "width": 1280,
+              "height": 698
+            },
+            {
+              "type": "image",
+              "src": "assets/14ca8e7ed2df29d8.webp",
+              "width": 1280,
+              "height": 1280
+            },
+            {
+              "type": "image",
+              "src": "assets/06a610c273bb2a2b.webp",
+              "width": 1086,
+              "height": 1448
+            },
+            {
+              "type": "image",
+              "src": "assets/36a3617d46646ebe.webp",
+              "width": 1402,
+              "height": 1122
+            },
+            {
+              "type": "image",
+              "src": "assets/f882b4301e6f9c92.webp",
+              "width": 1672,
+              "height": 941
+            },
+            {
+              "type": "image",
+              "src": "assets/ec848c527dd9103c.webp",
+              "width": 1800,
+              "height": 982
+            },
+            {
+              "type": "image",
+              "src": "assets/b158e44f7932444c.webp",
+              "width": 1800,
+              "height": 982
+            },
+            {
+              "type": "image",
+              "src": "assets/207d71724631eb5f.webp",
+              "width": 1800,
+              "height": 982
+            },
+            {
+              "type": "image",
+              "src": "assets/69a635f9085c60fa.webp",
+              "width": 1323,
+              "height": 2200
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personal",
+      "title": "שטויות שלי",
+      "intro": "עולמות, סיפורים ודברים שלא נשארו במגירה.",
+      "projects": [
+        {
+          "id": "comic",
+          "title": "סימן לידה",
+          "description": "חוברת קומיקס מקורית · הפרק הראשון",
+          "items": [
+            {
+              "type": "image",
+              "src": "assets/fbdd50865650bfd3.webp",
+              "width": 887,
+              "height": 1774
+            },
+            {
+              "type": "image",
+              "src": "assets/0578ecd40826679a.webp",
+              "width": 887,
+              "height": 1774
+            },
+            {
+              "type": "image",
+              "src": "assets/b2265dd9c0befa6c.webp",
+              "width": 1024,
+              "height": 1536
+            },
+            {
+              "type": "image",
+              "src": "assets/4deb863334dda05d.webp",
+              "width": 862,
+              "height": 1825
+            },
+            {
+              "type": "image",
+              "src": "assets/da2a0837416f485b.webp",
+              "width": 863,
+              "height": 1823
+            },
+            {
+              "type": "image",
+              "src": "assets/32254b8047762cbc.webp",
+              "width": 862,
+              "height": 1825
+            },
+            {
+              "type": "image",
+              "src": "assets/b5540282ad0d09ca.webp",
+              "width": 862,
+              "height": 1825
+            },
+            {
+              "type": "image",
+              "src": "assets/d47c5fc85401720b.webp",
+              "width": 862,
+              "height": 1825
+            },
+            {
+              "type": "image",
+              "src": "assets/e632291f6d8d8a1e.webp",
+              "width": 863,
+              "height": 1822
+            },
+            {
+              "type": "image",
+              "src": "assets/1e335c60378b61c8.webp",
+              "width": 864,
+              "height": 1820
+            },
+            {
+              "type": "image",
+              "src": "assets/508c080834bc4ac9.webp",
+              "width": 864,
+              "height": 1821
+            },
+            {
+              "type": "image",
+              "src": "assets/66da7cc5df0ba2a4.webp",
+              "width": 864,
+              "height": 1821
+            },
+            {
+              "type": "image",
+              "src": "assets/be9c78dd6fda0fd3.webp",
+              "width": 1024,
+              "height": 1536
+            },
+            {
+              "type": "image",
+              "src": "assets/2ffb47132b7a1cce.webp",
+              "width": 1024,
+              "height": 1536
+            },
+            {
+              "type": "image",
+              "src": "assets/7b0294b707967c75.webp",
+              "width": 1024,
+              "height": 1536
+            },
+            {
+              "type": "image",
+              "src": "assets/05848e764d085dcd.webp",
+              "width": 1024,
+              "height": 1536
+            },
+            {
+              "type": "image",
+              "src": "assets/6938a697c9b723ce.webp",
+              "width": 1023,
+              "height": 1537
+            },
+            {
+              "type": "image",
+              "src": "assets/6c95c23b5ff99505.webp",
+              "width": 1023,
+              "height": 1537
+            },
+            {
+              "type": "image",
+              "src": "assets/9378a88d687ea402.webp",
+              "width": 1023,
+              "height": 1537
+            },
+            {
+              "type": "image",
+              "src": "assets/b5f668f5bc77c2d2.webp",
+              "width": 1023,
+              "height": 1537
+            },
+            {
+              "type": "image",
+              "src": "assets/c9196da19e562977.webp",
+              "width": 1023,
+              "height": 1537
+            },
+            {
+              "type": "image",
+              "src": "assets/e7aa5b87d2df418f.webp",
+              "width": 1023,
+              "height": 1537
+            },
+            {
+              "type": "image",
+              "src": "assets/948f9f227e728679.webp",
+              "width": 1023,
+              "height": 1537
+            },
+            {
+              "type": "image",
+              "src": "assets/8cedf4f68f8964a1.webp",
+              "width": 1023,
+              "height": 1537
+            },
+            {
+              "type": "image",
+              "src": "assets/63f60f7d5b82021d.webp",
+              "width": 1023,
+              "height": 1537
+            },
+            {
+              "type": "image",
+              "src": "assets/05f90b27fd49eca5.webp",
+              "width": 1024,
+              "height": 1536
+            },
+            {
+              "type": "image",
+              "src": "assets/ecb83cabf15a7b83.webp",
+              "width": 1024,
+              "height": 1536
+            },
+            {
+              "type": "image",
+              "src": "assets/23e4a86621cbae1f.webp",
+              "width": 1024,
+              "height": 1536
+            },
+            {
+              "type": "image",
+              "src": "assets/0a02915d288d60ae.webp",
+              "width": 1024,
+              "height": 1536
+            },
+            {
+              "type": "image",
+              "src": "assets/ff937b164192ab4e.webp",
+              "width": 1024,
+              "height": 1536
+            },
+            {
+              "type": "image",
+              "src": "assets/deaaa9b2231cdd24.webp",
+              "width": 1023,
+              "height": 1537
+            },
+            {
+              "type": "image",
+              "src": "assets/ba20e87ec5e08616.webp",
+              "width": 1023,
+              "height": 1537
+            },
+            {
+              "type": "image",
+              "src": "assets/53256adadb52b471.webp",
+              "width": 1023,
+              "height": 1537
+            },
+            {
+              "type": "image",
+              "src": "assets/d8eb434167267cb0.webp",
+              "width": 1023,
+              "height": 1537
+            },
+            {
+              "type": "image",
+              "src": "assets/5c84ede39d836619.webp",
+              "width": 1023,
+              "height": 1537
+            },
+            {
+              "type": "image",
+              "src": "assets/976061ace0abef19.webp",
+              "width": 1024,
+              "height": 1536
+            },
+            {
+              "type": "image",
+              "src": "assets/923244d252430741.webp",
+              "width": 1024,
+              "height": 1536
+            }
+          ]
+        },
+        {
+          "id": "pink-centipede",
+          "title": "פינק סנטפיד",
+          "description": "",
+          "items": [
+            {
+              "type": "image",
+              "src": "assets/add35acfc9a5fa08.webp",
+              "width": 1476,
+              "height": 2200
+            },
+            {
+              "type": "image",
+              "src": "assets/fae163d8b4ae043a.webp",
+              "width": 1024,
+              "height": 1536
+            },
+            {
+              "type": "image",
+              "src": "assets/a8683c0e9f0d2456.webp",
+              "width": 1024,
+              "height": 1536
+            },
+            {
+              "type": "image",
+              "src": "assets/ba96ecba0747b9fc.webp",
+              "width": 1024,
+              "height": 1536
+            },
+            {
+              "type": "image",
+              "src": "assets/2ed2053adce7874b.webp",
+              "width": 1024,
+              "height": 1536
+            },
+            {
+              "type": "image",
+              "src": "assets/9c0d423a62f840ff.webp",
+              "width": 1024,
+              "height": 1536
+            }
+          ]
+        },
+        {
+          "id": "two-worlds",
+          "title": "שני עולמות",
+          "description": "עולם מקורי של מלאכים ושדים",
+          "items": [
+            {
+              "type": "image",
+              "src": "assets/2494744ea616e387.webp",
+              "width": 1024,
+              "height": 1536
+            },
+            {
+              "type": "image",
+              "src": "assets/5a0ef52e33d36a8d.webp",
+              "width": 1024,
+              "height": 1536
+            },
+            {
+              "type": "image",
+              "src": "assets/90c0f7a13069312d.webp",
+              "width": 1476,
+              "height": 2200
+            },
+            {
+              "type": "image",
+              "src": "assets/ff5fae94701b6539.webp",
+              "width": 1800,
+              "height": 1800
+            },
+            {
+              "type": "image",
+              "src": "assets/14a5e2e8f2f8aa77.webp",
+              "width": 1476,
+              "height": 2200
+            },
+            {
+              "type": "image",
+              "src": "assets/ce5723e7af889df5.webp",
+              "width": 1800,
+              "height": 1800
+            },
+            {
+              "type": "image",
+              "src": "assets/477d1ae42f186733.webp",
+              "width": 1800,
+              "height": 1800
+            }
+          ]
+        },
+        {
+          "id": "the-pain-in-silence",
+          "title": "הכאב שבשקט",
+          "description": "מחזה מקורי · לקריאה מלאה",
+          "items": [
+            {
+              "type": "text",
+              "src": "assets/f06bc1383d0be937.txt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "videos",
+      "title": "סרטונים",
+      "intro": "רעיונות בתנועה.",
+      "projects": [
+        {
+          "id": "english-course",
+          "title": "קורס אנגלית",
+          "description": "",
+          "items": [
+            {
+              "type": "video",
+              "src": "assets/d0b4eebeab2f8ec3.mp4",
+              "poster": "assets/d0b4eebeab2f8ec3.jpg"
+            },
+            {
+              "type": "video",
+              "src": "assets/57137a34bf6577ff.mp4",
+              "poster": "assets/57137a34bf6577ff.jpg"
+            },
+            {
+              "type": "video",
+              "src": "assets/f358b2cd8339ccb4.mp4",
+              "poster": "assets/f358b2cd8339ccb4.jpg"
+            },
+            {
+              "type": "video",
+              "src": "assets/e17a3528f465726f.mp4",
+              "poster": "assets/e17a3528f465726f.jpg"
+            }
+          ]
+        },
+        {
+          "id": "ikea",
+          "title": "איקאה",
+          "description": "",
+          "items": [
+            {
+              "type": "video",
+              "src": "assets/bb14ac39d7bd81eb.mp4",
+              "poster": "assets/bb14ac39d7bd81eb.jpg"
+            },
+            {
+              "type": "video",
+              "src": "assets/6e207014539a5d60.mp4",
+              "poster": "assets/6e207014539a5d60.jpg"
+            },
+            {
+              "type": "video",
+              "src": "assets/da41901ad36b2956.mp4",
+              "poster": "assets/da41901ad36b2956.jpg"
+            }
+          ]
+        },
+        {
+          "id": "oreo-time",
+          "title": "OREO TIME",
+          "description": "",
+          "items": [
+            {
+              "type": "video",
+              "src": "assets/33b988c7dcda7ce9.mp4",
+              "poster": "assets/33b988c7dcda7ce9.jpg"
+            }
+          ]
+        },
+        {
+          "id": "sharks",
+          "title": "כריש זה לא לברק",
+          "description": "",
+          "items": [
+            {
+              "type": "video",
+              "src": "assets/fa14ce239cac3014.mp4",
+              "poster": "assets/fa14ce239cac3014.jpg"
+            },
+            {
+              "type": "video",
+              "src": "assets/372463f23a5368f6.mp4",
+              "poster": "assets/372463f23a5368f6.jpg"
+            },
+            {
+              "type": "video",
+              "src": "assets/75184b1220642645.mp4",
+              "poster": "assets/75184b1220642645.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "characters",
+      "title": "דמויות מותג",
+      "intro": "לתת לרעיון פנים ואופי.",
+      "projects": [
+        {
+          "id": "ikea-build-together",
+          "title": "איקאה בונים ביחד",
+          "description": "דמות מותג שמחברת בין אנשים",
+          "items": [
+            {
+              "type": "image",
+              "src": "assets/ffde0a1d40d05c8a.webp",
+              "width": 1024,
+              "height": 1536
+            },
+            {
+              "type": "image",
+              "src": "assets/97bbd7f81b12e7c9.webp",
+              "width": 1024,
+              "height": 1536
+            },
+            {
+              "type": "image",
+              "src": "assets/ffae1877ba0389e4.webp",
+              "width": 1083,
+              "height": 1453
+            },
+            {
+              "type": "image",
+              "src": "assets/1463de2b6476e649.webp",
+              "width": 1024,
+              "height": 1536
+            },
+            {
+              "type": "image",
+              "src": "assets/5e33b56b9bdae319.webp",
+              "width": 1024,
+              "height": 1536
+            }
+          ]
+        },
+        {
+          "id": "adobe-brand-character",
+          "title": "ADOBE BRAND CHARACTER",
+          "description": "דמות אחת. אינסוף כלי יצירה.",
+          "items": [
+            {
+              "type": "image",
+              "src": "assets/c15367ac7463f4b8.webp",
+              "width": 1254,
+              "height": 1254
+            },
+            {
+              "type": "image",
+              "src": "assets/f1c9280a41e6f4c0.webp",
+              "width": 1254,
+              "height": 1254
+            },
+            {
+              "type": "image",
+              "src": "assets/11d8024d1f37fcd6.webp",
+              "width": 1254,
+              "height": 1254
+            },
+            {
+              "type": "image",
+              "src": "assets/a8d43329f37b8b3c.webp",
+              "width": 1254,
+              "height": 1254
+            },
+            {
+              "type": "image",
+              "src": "assets/eaf2313b025bd5a6.webp",
+              "width": 1254,
+              "height": 1254
+            },
+            {
+              "type": "image",
+              "src": "assets/ff753b9d53472160.webp",
+              "width": 1254,
+              "height": 1254
+            },
+            {
+              "type": "image",
+              "src": "assets/6438f4979947e906.webp",
+              "width": 1254,
+              "height": 1254
+            },
+            {
+              "type": "image",
+              "src": "assets/0ac4719500f11f3a.webp",
+              "width": 1254,
+              "height": 1254
+            },
+            {
+              "type": "image",
+              "src": "assets/eb87555eefc5edeb.webp",
+              "width": 1254,
+              "height": 1254
+            },
+            {
+              "type": "video",
+              "src": "assets/5755e8d4242c7317.mp4",
+              "poster": "assets/5755e8d4242c7317.jpg"
+            },
+            {
+              "type": "video",
+              "src": "assets/163d76138e8b564c.mp4",
+              "poster": "assets/163d76138e8b564c.jpg"
+            },
+            {
+              "type": "video",
+              "src": "assets/5a92ab02b69223a5.mp4",
+              "poster": "assets/5a92ab02b69223a5.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "portrait": "assets/2fd1e192ad8a8b1d.webp"
+}
