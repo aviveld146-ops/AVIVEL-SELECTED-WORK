@@ -117,7 +117,7 @@ dialog.addEventListener('keydown', event => { if (event.key === 'ArrowLeft') $('
 window.addEventListener('hashchange', () => { if (content) route(); });
 async function init() {
   try {
-    const responses = await Promise.all([fetch('content.json'), fetch('project-notes.json')]);
+    const responses = await Promise.all([fetch('content.json?v=six-categories-6'), fetch('project-notes.json')]);
     if (responses.some(response => !response.ok)) throw new Error('Content load failed');
     const [data, notes] = await Promise.all(responses.map(response => response.json()));
     content = data;
