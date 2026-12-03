@@ -15,7 +15,11 @@ h1,h2,h3{letter-spacing:-.04em;font-weight:700}
 .category-nav a[aria-current="page"]{background:var(--lime);border-color:#afc64e;box-shadow:0 3px 0 #9db23e45}
 .category-nav .count{display:inline-grid;place-items:center;min-width:28px;height:28px;padding-inline:6px;border-radius:50%;background:#edf0e7;color:#4e594a;font-family:"Assistant",Arial,sans-serif;font-size:1rem;font-weight:600}
 .category-nav a[aria-current="page"] .count{background:var(--ink);color:#fff}
-.project-nav a{font-size:1.0625rem;line-height:1.5}
+.project-nav{gap:8px}
+.project-nav>span{font-size:1rem;font-weight:600}
+.project-nav a{display:flex;align-items:center;min-height:48px;padding:10px 14px;border:1px solid #cbd3c4;border-radius:10px;background:var(--white);font-size:1.1875rem;font-weight:600;line-height:1.5;transition:background .2s,border-color .2s}
+.project-nav a:hover,.project-nav a:focus-visible{background:#f0f4e9;border-color:#7d8e70;color:var(--ink)}
+@media(min-width:901px){.work-layout{grid-template-columns:190px minmax(0,1fr)}}
 .project-heading{margin-bottom:18px;align-items:center}
 .project-context{font-size:.9375rem;color:var(--muted);margin-bottom:12px;font-weight:600}
 .project h3{font-size:clamp(1.8rem,3.2vw,2.5rem);font-weight:700;line-height:1.18;overflow-wrap:anywhere}
