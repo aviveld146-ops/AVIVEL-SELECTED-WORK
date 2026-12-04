@@ -51,7 +51,7 @@ function selectCategory(id, scroll = false) {
   const selectedLink = $(`[data-category="${category.id}"]`);
   if (scroll) selectedLink.scrollIntoView({block:'nearest', inline:'center', behavior:'instant'});
   $('#category-heading').innerHTML = `<h2>${category.title}</h2><p>${category.intro}</p>`;
-  $('#project-nav').innerHTML = '<span>מה יש כאן</span>' + category.projects.map(project => `<a href="#${category.id}/${project.id}">${escapeHTML(isolate(project.title))}</a>`).join('');
+  $('#project-nav').innerHTML = '<span>תבחרו עבודה</span>' + category.projects.map(project => `<a href="#${category.id}/${project.id}">${escapeHTML(isolate(project.title))}</a>`).join('');
   $('#projects').innerHTML = category.projects.map(projectMarkup).join('');
   $('#projects').querySelectorAll('video').forEach(video => video.addEventListener('play', () => document.querySelectorAll('video').forEach(other => { if (other !== video) other.pause(); })));
   categoryObserver = new IntersectionObserver(entries => entries.forEach(entry => { if (!entry.isIntersecting) return; categoryObserver.unobserve(entry.target); loadWriting(entry.target); }), {rootMargin:'700px'});
