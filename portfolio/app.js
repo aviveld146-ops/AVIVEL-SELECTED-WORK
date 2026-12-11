@@ -123,9 +123,19 @@ async function init() {
     content = data;
     content.categories.forEach(category => category.projects.forEach(project => Object.assign(project, notes[project.id] || {})));
     $('#category-nav').innerHTML = content.categories.map(category => `<a href="#${category.id}" data-category="${category.id}">${category.title}<span class="count">${category.projects.length}</span></a>`).join('');
-    const designs = content.categories.find(category => category.id === 'design').projects;
-    $('#hero-main').src = designs.find(project => project.id === 'oreo').items[0].src;
-    $('#hero-small').src = content.categories.find(category => category.id === 'characters').projects[1].items[0].src;
+    const selected = [
+      ['copy', 'apropo', .55, 30, -9],
+      ['design', 'golda-kawiaii-chaos', .75, -10, 7],
+      ['copy', 'marvel-one-in-nine', .95, -42, -5],
+      ['design', 'oreo-swatch', 1.2, -12, 5],
+      ['characters', 'adobe-brand-character', 1.45, 38, -6],
+      ['design', 'oreo', 1.75, 0, 4]
+    ];
+    $('#selected-wave').innerHTML = selected.map(([categoryId, projectId, size, lift, turn], index) => {
+      const project = content.categories.find(category => category.id === categoryId).projects.find(project => project.id === projectId);
+      const item = project.items.find(item => item.type === 'image');
+      return `<a class="wave-card" href="#${categoryId}/${projectId}" aria-label="פתיחת ${escapeHTML(isolate(project.title))}" style="--size:${size};--lift:${lift}px;--turn:${turn}deg;--delay:${index * -.8}s"><figure><img src="${escapeHTML(item.src)}" alt="${escapeHTML(isolate(project.title))}" width="${item.width}" height="${item.height}" ${index === selected.length - 1 ? 'fetchpriority="high"' : ''} decoding="async"><figcaption>${escapeHTML(isolate(project.title))}</figcaption></figure></a>`;
+    }).join('');
     $('#portrait').src = content.portrait;
     selectCategory('copy');
     // Do not restore a section from a previous visit or a bookmarked fragment.
