@@ -8,6 +8,13 @@ let content, currentCategory, categoryObserver, lightboxImages = [], lightboxInd
 let navigationVersion = 0;
 const writingLoads = new WeakMap();
 const dialog = $('#lightbox');
+// Keep stacked mobile navigation aligned when fonts or viewport size change.
+const workNavigationObserver = new ResizeObserver(entries => {
+  entries.forEach(({target}) => {
+    document.documentElement.style.setProperty(`--${target.id}-height`, `${target.getBoundingClientRect().height}px`);
+  });
+});
+['category-nav', 'project-nav'].forEach(id => workNavigationObserver.observe(document.getElementById(id)));
 function imageMarkup(item, title, index) {
   const ratio = item.width / item.height;
   return `<figure class="art" style="--art-ratio:${ratio}"><button type="button" data-image="${escapeHTML(item.src)}" aria-label="הגדלת ${escapeHTML(isolate(title))}, תמונה ${index + 1}"><img src="${escapeHTML(item.src)}" width="${item.width}" height="${item.height}" alt="${escapeHTML(isolate(title))} · תמונה ${index + 1}" loading="lazy" decoding="async"></button></figure>`;
