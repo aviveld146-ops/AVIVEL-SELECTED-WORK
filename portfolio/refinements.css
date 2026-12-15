@@ -86,7 +86,7 @@ h1,h2,h3{letter-spacing:-.04em;font-weight:700}
   .gallery--comic{gap:20px}
   .project{margin-bottom:38px;padding-bottom:38px}
   .about-grid{grid-template-columns:1fr}
-  .about-visual{width:100%;max-width:none;min-height:0}
+  .about-visual{width:100%;max-width:none;min-height:0;order:0}
   .about-visual img{position:static;height:auto;object-fit:contain}
   .about h2{font-size:2.7rem}
   .about-copy .lead{font-size:1.375rem!important}
