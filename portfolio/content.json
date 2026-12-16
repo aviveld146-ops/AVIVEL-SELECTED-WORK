@@ -1182,6 +1182,60 @@
               "src": "assets/69a635f9085c60fa.webp",
               "width": 1323,
               "height": 2200
+            },
+            {
+              "type": "image",
+              "src": "assets/netflix-football-haaland.png",
+              "width": 1024,
+              "height": 1536
+            },
+            {
+              "type": "image",
+              "src": "assets/super-pharm-perfume.png",
+              "width": 1672,
+              "height": 941
+            },
+            {
+              "type": "image",
+              "src": "assets/super-pharm-shampoo.png",
+              "width": 1672,
+              "height": 941
+            },
+            {
+              "type": "image",
+              "src": "assets/purple-heroes.jpg",
+              "width": 922,
+              "height": 1152
+            },
+            {
+              "type": "image",
+              "src": "assets/netflix-football-mbappe.png",
+              "width": 1024,
+              "height": 1536
+            },
+            {
+              "type": "image",
+              "src": "assets/netflix-football-ronaldo.png",
+              "width": 1024,
+              "height": 1536
+            },
+            {
+              "type": "image",
+              "src": "assets/bazooka-postman.png",
+              "width": 1402,
+              "height": 1122
+            },
+            {
+              "type": "image",
+              "src": "assets/bazooka-karsen.png",
+              "width": 1402,
+              "height": 1122
+            },
+            {
+              "type": "image",
+              "src": "assets/bazooka-sharshar.png",
+              "width": 1402,
+              "height": 1122
             }
           ]
         }
