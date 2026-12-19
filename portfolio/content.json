@@ -247,23 +247,23 @@
           "items": [
             {
               "type": "video",
-              "src": "assets/d0b4eebeab2f8ec3.mp4",
-              "poster": "assets/d0b4eebeab2f8ec3.jpg"
+              "src": "assets/english-course-updated-1.mp4",
+              "poster": "assets/english-course-updated-1.jpg"
             },
             {
               "type": "video",
-              "src": "assets/57137a34bf6577ff.mp4",
-              "poster": "assets/57137a34bf6577ff.jpg"
+              "src": "assets/english-course-updated-2.mp4",
+              "poster": "assets/english-course-updated-2.jpg"
             },
             {
               "type": "video",
-              "src": "assets/f358b2cd8339ccb4.mp4",
-              "poster": "assets/f358b2cd8339ccb4.jpg"
+              "src": "assets/english-course-updated-3.mp4",
+              "poster": "assets/english-course-updated-3.jpg"
             },
             {
               "type": "video",
-              "src": "assets/e17a3528f465726f.mp4",
-              "poster": "assets/e17a3528f465726f.jpg"
+              "src": "assets/english-course-updated-4.mp4",
+              "poster": "assets/english-course-updated-4.jpg"
             }
           ]
         },
