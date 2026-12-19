@@ -57,7 +57,7 @@ function selectCategory(id, scroll = false) {
   document.querySelectorAll('[data-category]').forEach(link => { if (link.dataset.category === category.id) link.setAttribute('aria-current', 'page'); else link.removeAttribute('aria-current'); });
   const selectedLink = $(`[data-category="${category.id}"]`);
   if (scroll) selectedLink.scrollIntoView({block:'nearest', inline:'center', behavior:'instant'});
-  $('#category-heading').innerHTML = `<h2>${category.title}</h2><p>${category.intro}</p>`;
+  $('#category-heading').innerHTML = `<h2>${escapeHTML(isolate(category.title))}</h2><p>${escapeHTML(isolate(category.intro))}</p>`;
   $('#project-nav').innerHTML = '<span>תבחרו עבודה</span>' + category.projects.map(project => `<a href="#${category.id}/${project.id}">${escapeHTML(isolate(project.title))}</a>`).join('');
   $('#projects').innerHTML = category.projects.map(projectMarkup).join('');
   $('#projects').querySelectorAll('video').forEach(video => video.addEventListener('play', () => document.querySelectorAll('video').forEach(other => { if (other !== video) other.pause(); })));
@@ -124,12 +124,12 @@ dialog.addEventListener('keydown', event => { if (event.key === 'ArrowLeft') $('
 window.addEventListener('hashchange', () => { if (content) route(); });
 async function init() {
   try {
-    const responses = await Promise.all([fetch('content.json?v=mcdonalds-seven-21'), fetch('project-notes.json')]);
+    const responses = await Promise.all([fetch('content.json?v=category-titles-23'), fetch('project-notes.json')]);
     if (responses.some(response => !response.ok)) throw new Error('Content load failed');
     const [data, notes] = await Promise.all(responses.map(response => response.json()));
     content = data;
     content.categories.forEach(category => category.projects.forEach(project => Object.assign(project, notes[project.id] || {})));
-    $('#category-nav').innerHTML = content.categories.map(category => `<a href="#${category.id}" data-category="${category.id}">${category.title}<span class="count">${category.projects.length}</span></a>`).join('');
+    $('#category-nav').innerHTML = content.categories.map(category => `<a href="#${category.id}" data-category="${category.id}">${escapeHTML(isolate(category.title))}<span class="count">${category.projects.length}</span></a>`).join('');
     const selected = [
       ['copy', 'apropo', .55, 30, -9],
       ['design', 'golda-kawiaii-chaos', .75, -10, 7],
