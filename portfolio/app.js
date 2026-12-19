@@ -140,7 +140,10 @@ async function init() {
     ];
     $('#selected-wave').innerHTML = selected.map(([categoryId, projectId, size, lift, turn], index) => {
       const project = content.categories.find(category => category.id === categoryId).projects.find(project => project.id === projectId);
-      const item = project.items.find(item => item.type === 'image');
+      // The square campaign cover keeps the complete mark legible in the wave.
+      const item = projectId === 'marvel-one-in-nine'
+        ? {src:'assets/f0d4a0bf020762be.webp', width:1254, height:1254}
+        : project.items.find(item => item.type === 'image');
       return `<a class="wave-card" href="#${categoryId}/${projectId}" aria-label="פתיחת ${escapeHTML(isolate(project.title))}" style="--size:${size};--lift:${lift}px;--turn:${turn}deg;--delay:${index * -.8}s"><figure><img src="${escapeHTML(item.src)}" alt="${escapeHTML(isolate(project.title))}" width="${item.width}" height="${item.height}" ${index === selected.length - 1 ? 'fetchpriority="high"' : ''} decoding="async"><figcaption>${escapeHTML(isolate(project.title))}</figcaption></figure></a>`;
     }).join('');
     $('#portrait').src = content.portrait;
