@@ -74,33 +74,27 @@
           "items": [
             {
               "type": "image",
-              "src": "assets/f0d4a0bf020762be.webp",
-              "width": 1254,
-              "height": 1254
-            },
-            {
-              "type": "image",
-              "src": "assets/62b47bd94bacf71d.webp",
-              "width": 1062,
-              "height": 2200
-            },
-            {
-              "type": "image",
-              "src": "assets/093e8d1a50007253.webp",
-              "width": 780,
-              "height": 1740
-            },
-            {
-              "type": "image",
-              "src": "assets/1673b2af156b4442.webp",
+              "src": "assets/one-in-nine-she-hulk-v2.png",
               "width": 378,
               "height": 1280
             },
             {
               "type": "image",
-              "src": "assets/45fabb61b3568a61.webp",
+              "src": "assets/one-in-nine-captain-marvel-v2.png",
               "width": 780,
               "height": 1740
+            },
+            {
+              "type": "image",
+              "src": "assets/one-in-nine-black-widow-v2.png",
+              "width": 780,
+              "height": 1740
+            },
+            {
+              "type": "image",
+              "src": "assets/one-in-nine-invisible-woman-v2.png",
+              "width": 868,
+              "height": 1800
             }
           ]
         },
