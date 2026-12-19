@@ -274,18 +274,18 @@
           "items": [
             {
               "type": "video",
-              "src": "assets/bb14ac39d7bd81eb.mp4",
-              "poster": "assets/bb14ac39d7bd81eb.jpg"
+              "src": "assets/ikea-updated-1.mp4",
+              "poster": "assets/ikea-updated-1.jpg"
             },
             {
               "type": "video",
-              "src": "assets/6e207014539a5d60.mp4",
-              "poster": "assets/6e207014539a5d60.jpg"
+              "src": "assets/ikea-updated-2.mp4",
+              "poster": "assets/ikea-updated-2.jpg"
             },
             {
               "type": "video",
-              "src": "assets/da41901ad36b2956.mp4",
-              "poster": "assets/da41901ad36b2956.jpg"
+              "src": "assets/ikea-updated-3.mp4",
+              "poster": "assets/ikea-updated-3.jpg"
             }
           ]
         },
